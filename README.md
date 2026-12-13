@@ -8,7 +8,7 @@ My closed projects:<br>
 🍉 Arbuzian V2<br>
 💉 Experimental manual-map injectors<br>
 And plenty of other things...<br>
-![Helloworld("print")](helloworldprint.jpg)
+![Helloworld("print")](helloworldprint2.jpg)
 <br>
 ^-^<br>
 <sub>I’ll add smth else here a bit later...</sub><br>
