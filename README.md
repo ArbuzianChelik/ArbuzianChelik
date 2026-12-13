@@ -1,10 +1,11 @@
 # Coding 4 fun!
-I’m interested in reverse engineering, as well as game cheats and mods.
-My open projects:
-🍉 Arbuzian-cs2 (v1) – a semi-working cheat for CS2 (please don’t use it).
-📜 PAoC (AoC) – a mod for Ages of Conflict.
-My closed projects:
-🍉 Arbuzian V2
-💉 Experimental manual-map injectors
-And plenty of other things...
+I’m interested in reverse engineering, as well as game cheats and mods.<br>
+My open projects:<br>
+🍉 Arbuzian-cs2 (v1) – a semi-working cheat for CS2 (please don’t use it).<br>
+📜 PAoC (AoC) – a mod for Ages of Conflict.<br>
+<br>
+My closed projects:<br>
+🍉 Arbuzian V2<br>
+💉 Experimental manual-map injectors<br>
+And plenty of other things...<br>
 ^-^
